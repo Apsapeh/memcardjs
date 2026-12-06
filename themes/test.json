@@ -1,0 +1,22 @@
+{
+    "name": "Test theme",
+    "questions": [
+        {
+            "question": "How many paws does a cat have?",
+            "mode": "s",
+            "rightAnswers": ["4"],
+            "wrongAnswers": ["15"],
+            "randomWrongAnswers": [
+                {"from": 1, "to": 6},
+                {"from": 1, "to": 6}
+            ]
+        },
+        {
+            "question": "Какая бывает вода в бутылках?",
+            "mode": "a",
+            "rightAnswers": ["Газированная", "Негазированная"],
+            "wrongAnswers": ["Морская", "Живая"],
+            "randomWrongAnswers": []
+        }
+    ]
+}
