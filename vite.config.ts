@@ -7,7 +7,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 // https://vite.dev/config/
 export default defineConfig({
   // GitHub Pages serves the app under /<repo>/. Change to your repository name.
-  base: '/',
+  base: '/memcardjs/',
   plugins: [
     vue(),
     vueDevTools(),
